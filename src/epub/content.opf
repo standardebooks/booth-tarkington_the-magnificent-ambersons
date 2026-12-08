@@ -31,27 +31,27 @@
 		<dc:title id="title">The Magnificent Ambersons</dc:title>
 		<meta property="file-as" refines="#title">Magnificent Ambersons, The</meta>
 		<dc:subject id="subject-1">Inheritance and succession--Fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Indiana--Fiction</dc:subject>
-		<dc:subject id="subject-4">Domestic fiction</dc:subject>
-		<dc:subject id="subject-5">Children of the rich--Fiction</dc:subject>
-		<dc:subject id="subject-6">Mothers and sons--Fiction</dc:subject>
-		<dc:subject id="subject-7">Loss (Psychology)--Fiction</dc:subject>
-		<dc:subject id="subject-8">Social change--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008104235</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Indiana--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008104386</meta>
+		<dc:subject id="subject-4">Domestic fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh86004353</meta>
+		<dc:subject id="subject-5">Children of the rich--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008100487</meta>
+		<dc:subject id="subject-6">Mothers and sons--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008107231</meta>
+		<dc:subject id="subject-7">Loss (Psychology)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008106913</meta>
+		<dc:subject id="subject-8">Social change--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2010113466</meta>
 		<meta property="schema:genre">Fiction</meta>
